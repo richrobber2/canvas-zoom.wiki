@@ -23,3 +23,12 @@ The problem is that your scale in the browser is not 100%, check that you have 1
 https://user-images.githubusercontent.com/22278673/231111357-dbfdfa11-6b97-4ae8-aa71-ca538a36782a.mp4
 
 
+# I deleted the extension, but some elements of the extension remain
+1) in powershell or cmd Go to the folder `stable-diffusion-webui\venv\Scripts`
+2) Enter the following commands
+
+  `activate`
+
+ `pip uninstall gradio`
+
+  `pip install gradio==3.23.0`
