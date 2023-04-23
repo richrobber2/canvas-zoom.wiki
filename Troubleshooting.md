@@ -24,7 +24,7 @@ https://user-images.githubusercontent.com/22278673/231111357-dbfdfa11-6b97-4ae8-
 
 # The movement key ( F ) is stuck
 
-Check if you have the "Automatically search the page text when typing" setting enabled in your browser and turn it off. 
+Check if you have the **"Automatically search the page text when typing"** setting enabled in your browser and turn it off. 
 
 You can also use mouse+wheel(hold) to move.
 
