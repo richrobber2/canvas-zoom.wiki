@@ -4,6 +4,10 @@
 
 ![image](https://user-images.githubusercontent.com/22278673/231107869-10ea7414-5d37-4738-a684-f4af858da784.png)
 
+Also if you see this inscription you also need to update
+
+![image](https://user-images.githubusercontent.com/22278673/233856860-bb60f01a-4aee-4936-826d-1d42f95d385b.png)
+
 As of 11.04, the latest version in the screenshot above. If the version is different from the one in the screenshot, update webui manually via **git pull**
 
 ## Google collab
