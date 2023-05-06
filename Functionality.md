@@ -1,7 +1,7 @@
 # For Beginners
 Use the context menu to customize the hotkeys.
 
-Important functions you should know: **[Moving canvas](#moving-canvas)** , **[Zooming canvas](#zooming-canvas)**, **[Undo](#undo-last-action)**, **[Reset zoom](#reset-zoom)**, **[Overlap elements](#toggle-overlap-elements)**  and **[Fit to screen](#fit-to-screen)**
+Important functions you should know: **[Moving canvas](#moving-canvas)** , **[Zooming canvas](#zooming-canvas)**, **[Undo](#undo-last-action)**, **[Reset zoom](#reset-zoom)** and **[Fullscreen mode](#fit-to-screen)**
 
 # Default hotkeys:
 
@@ -88,7 +88,7 @@ https://user-images.githubusercontent.com/22278673/230693976-18680edb-332a-45dd-
 
 <br />
 
-### Fit to screen <a name="fit-to-screen"></a>
+### Fullscreen mode <a name="fit-to-screen"></a>
 You can immediately zoom in on the image so that it fits into your screen on **S**.
 
 https://user-images.githubusercontent.com/22278673/230694112-d4633df7-88ab-45c7-a950-d300b6071388.mp4
