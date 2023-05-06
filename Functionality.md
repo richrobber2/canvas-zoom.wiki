@@ -1,9 +1,9 @@
-## For Beginners
+# For Beginners
 Use the context menu to customize the hotkeys.
 
 Important functions you should know: **[Moving canvas](#moving-canvas)** , **[Zooming canvas](#zooming-canvas)**, **[Undo](#undo-last-action)**, **[Reset zoom](#reset-zoom)**, **[Overlap elements](#toggle-overlap-elements)**  and **[Fit to screen](#fit-to-screen)**
 
-## Default hotkeys:
+# Default hotkeys:
 
 **Shift + click or wheel (hold)** - Move canvas
 
@@ -33,6 +33,16 @@ Important functions you should know: **[Moving canvas](#moving-canvas)** , **[Zo
 
 **V** - Toggle brush transparency mode  ( Works only in Inpaint )
 
+# Features
+1 - You can fix the color bar wherever you want, for this purpose point the mouse on the place you want and press "T" and then every time you press "Q" the color bar will open in this place. If you click on the button in the right corner, the panel will reset and work as it should.
+
+2 - If you zoom in on a picture that is too wide to fit in the window, pressing "S" will magnify it to full screen width without the scroll bar.
+
+3 - You can add a white outline to the brush to better see its borders. You can turn it on in the context menu. It works only in Inpaint.
+
+4 - You can select the color of the mask in Inpaint and the color of all your lines will change to the color of the mask
+
+# Extension possibilities
 ## Context menu <a name="context-menu"></a>
 
 This application has a context menu that is called by **Right mouse button** , you must click in the image field in **Inpaint, Sketch, Inpaint Sketch**
@@ -49,9 +59,8 @@ https://user-images.githubusercontent.com/22278673/230694818-6cb0e66f-b30d-4923-
 
 ### Move via shift <a name="move-via-shift"></a>
 You can move canvas with **shift + wheel (hold)** 
-The movement goes where the mouse is pointing
 
-https://user-images.githubusercontent.com/22278673/230692150-f6e6b1b1-a8fc-4def-b0fe-570b8dd4f5d5.mp4
+https://user-images.githubusercontent.com/22278673/236589316-61267f90-eb9f-4169-b09e-2f29b3869465.mp4
 
 <br />
 
@@ -63,10 +72,11 @@ https://user-images.githubusercontent.com/22278673/230693840-2796973a-68eb-425e-
 <br />
 
 ## Zooming canvas <a name="zooming-canvas"></a>
+Zoom to where the mouse is pointing
 
 You can zoom canvas with **shift + wheel** 
 
-https://user-images.githubusercontent.com/22278673/230693887-1019b30d-a8a4-4aee-8d38-92327007d59f.mp4
+https://user-images.githubusercontent.com/22278673/236589299-75097937-4f37-4373-8466-e70301dce53b.mp4
 
 <br />
 
