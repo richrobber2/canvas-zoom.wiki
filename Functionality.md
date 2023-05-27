@@ -164,6 +164,8 @@ https://user-images.githubusercontent.com/22278673/230694636-8acb8104-8f64-4860-
 
 ### Button to get the dimensions of the image <a name="get-img-dem"></a> 
 
+Automatic1111 made this button native in webui 1.3, so I removed my solution from webui 1.3 and higher
+
 https://user-images.githubusercontent.com/22278673/234133537-b83bba34-5747-4cfe-8688-d3a3d5693631.mp4
 
 ### Filling the canvas with color <a name="fill-canvas"></a> 
