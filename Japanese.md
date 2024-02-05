@@ -1,5 +1,9 @@
 # Canvas Zoom
 
+「このページはChatGPTによって翻訳されました。そのため、ページ内に文法的な誤りがある可能性があります。」
+
+---
+
 [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)の拡張機能で、Inpaint、Sketch、Inpaint Sketchにズームインする機能を追加します。
 
 **この拡張機能はwebuiバージョン[1.1](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.1.0)、[1.2](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.2.0)、[1.3](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.3.0)に対応しています。**
