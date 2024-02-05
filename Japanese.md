@@ -20,7 +20,7 @@ Canvas Zoomは、**ControlNet**、**Regional Prompter**、**Latent Couple(Two Sh
 
 **この拡張機能の機能については、[canvas-zoom-showcase](https://github.com/richrobber2/canvas-zoom/wiki/Functionality)で確認できます。**
 
-# EN
+# JP
 
 設定から好きなようにホットキーを編集できます。
 
