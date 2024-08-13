@@ -1,5 +1,16 @@
 # RU
 
+## ⚠️ Важное уведомление / Important Notice
+
+
+С переходом Forge на Gradio версии 4+, это расширение больше не функционирует. Это изменение, вероятно, также затронет AUTO1111 в будущем.
+
+Однако не стоит отчаиваться! Canvas Zoom, скорее всего, обретет новую форму. Изначальная концепция расширения была полностью основана на Gradio 3 и решении его проблем, поэтому текущая версия несовместима с Gradio 4+.
+
+Как только Gradio 4+ основательно закрепится и станет стандартом, я планирую приступить к разработке нового проекта расширения. Этот новый проект сделает работу с редактором еще более удобной и перенесет основные полюбившиеся функции из текущего Canvas Zoom.
+
+## О расширении
+
 **Расширение совместимо с версией webui [1.1](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.1.0), [1.2](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.2.0),[1.3](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.3.0)**
 
 **Расширение полностью совместимо с webui версии [1.4](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.4.0), [1.5](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.5.1) и встроенным расширением canvas-zoom-and-pan. Тем не менее, я рекомендую отключить встроенное расширение.**
